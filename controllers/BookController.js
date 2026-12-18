@@ -109,8 +109,8 @@ exports.buyBook = async (req, res) => {
 
       mode: "payment",
 
-      success_url: "http://localhost:5173/payment-success",
-      cancel_url: "http://localhost:5173/payment-cancel",
+      success_url: "https://book-store-fe-phi.vercel.app/payment-success",
+      cancel_url: "https://book-store-fe-phi.vercel.app/payment-cancel",
     });
 
     let updatedBook = await bookModel.findByIdAndUpdate(id, { buyerMail });
